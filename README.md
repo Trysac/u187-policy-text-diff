@@ -22,7 +22,7 @@ print(render(diff, "markdown"))
 - `render(diff: PolicyDiff, fmt: Literal["markdown", "json"]) -> str`
 - `PolicyDiffError` (Exception)
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 Unlike standard `git diff` or character-level tools, this library understands document structure. It handles clause renumbering and reflowed text, ensuring significant policy changes are not buried in noise.
 
 ## Security

@@ -1,6 +1,6 @@
 # policy-text-diff
 
-![Build](https://github.com/factory/policy-text-diff/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/Trysac/u187-policy-text-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u187-policy-text-diff/actions/workflows/ci.yml)
 
 Section-aware diff of privacy policy and terms versions: matches headings across renumbering, performs word-level comparisons, flags review keywords, and renders to Markdown or JSON.
 
